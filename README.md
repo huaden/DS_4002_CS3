@@ -11,10 +11,10 @@ This repository has everything you need to work on a case study about image clas
 `Rubric.pdf` outlines the formatting, the criteria, and final expected results of the case study. This should be continually looked at throughout the project as it is the outline of the whole project
  
 **DATA**
-The `DATA` folder will hold the cropped rock, paper, and scissors images and the metadata for them. The original HaGRID annotation files are too large to store on github, so they must be downloaded during the project run. See `DATA/data_overview.pdf` for the data dictionary and more info about it. HaGRID is under CC BY-SA 4.0, so any images from it need credit to the original creators and the same license if you share your results.
+The `DATA` folder will hold the cropped rock, paper, and scissors images and the metadata for them. The original HaGRID annotation files are too large to store on github, so they must be downloaded during the project run. See `DATA/README.md` for the data dictionary and more info about what will be contained in the DATA folder. HaGRID is under CC BY-SA 4.0, so any images from it need credit to the original creators and the same license if you share your results.
  
 **SCRIPTS**
-The `SCRIPTS` folder holds the code. The data processing scripts and the game are finished and ready to run. `model.py` is a starter file, and the sections marked `TODO` are the part you write, this is to walk though how they model works and understanding what is actually going on.
+The `SCRIPTS` folder holds the code. The process for going through the code and replicating everything can be found in `SCRIPTS/README.md` file, which will walk you through how to run everything and provide `TODO` tasks through the scripts to help with understanding the project
  
 **REFERENCES**
 - [1] A. Nuzhdin, A. Nagaev, A. Sautin, A. Kapitanov, and K. Kvanchiani, “HaGRIDv2: 1M Images for Static and Dynamic Hand Gesture Recognition,” arXiv:2412.01508, 2024. [Online]. Available: https://www.alphaxiv.org/abs/2412.01508

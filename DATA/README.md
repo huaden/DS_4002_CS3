@@ -49,11 +49,3 @@ Since the dataset contains pictures of real people, privacy and responsible data
 | `hand_index` | Index indicating the specific hand in the source image. |
 | `mean_brightness` | Quality measure tracking average image brightness (for analysis only). |
 | `sharpness` | Quality measure tracking image sharpness via Laplacian variance (for analysis only). |
-
-## Explanatory Plots
-
-### Plot 1: Image Brightness Distribution by Gesture
-![Image Brightness Distribution by Gesture](../OUTPUT/brightness_distributions.png)
-
-### Plot 2: Hand Bounding Box Area by Gesture
-![Hand Bounding Box Area by Gesture](../OUTPUT/relative_hand_area_distributions.png)
